@@ -3,7 +3,7 @@ Welcome to the Litematic-Importer-WS-For-MCBE wiki!
 
 > 通过 WebSocket 将 **Litematica**（Java 版建筑投影）导入 **Minecraft 基岩版 (Bedrock Edition)** 的工具。
 >
-> **作者**：StarAwA117 & Hydrooxygen（Hydrooxygen 负责终端支持、预览、空气层裁剪等功能）
+> **作者**：StarAwA117 & Hydrooxzgen
 
 ## 目录
 
